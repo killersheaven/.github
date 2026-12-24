@@ -23,7 +23,6 @@ Website: [killersheaven.com](https://killersheaven.com)
 | `KLRS - 009` | [Evil Dead: Regeneration - Regenerated](https://killersheaven.com/recompilations/klrs-009) | PC / Xbox / PS2 | Coming Soon | Coming Soon |
 | `KLRS - 010` | [Liberation Maiden](https://killersheaven.com/recompilations/klrs-010) | iOS | Coming Soon | Coming Soon |
 | `KLRS - 011` | [Ehrgeiz: God Bless the Ring](https://killersheaven.com/recompilations/klrs-011) | Arcade (System 12) / PlayStation | Coming Soon | Coming Soon |
-| `KLRS - 012` | [Demon Front](https://killersheaven.com/recompilations/klrs-012) | Arcade (IGS PGM) | Coming Soon | Coming Soon |
 | `KLRS - 013` | [Soul Edge](https://killersheaven.com/recompilations/klrs-013) | Arcade (System 11) / PlayStation | Coming Soon | Coming Soon |
 | `KLRS - 014` | [Frog Minutes](https://killersheaven.com/recompilations/klrs-014) | Android | Coming Soon | Coming Soon |
 | `KLRS - 015` | [Um Jammer Lammy NOW!](https://killersheaven.com/recompilations/klrs-015) | Arcade (System 12) | Coming Soon | Coming Soon |
